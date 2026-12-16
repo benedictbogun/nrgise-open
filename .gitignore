@@ -10,4 +10,3 @@ site/
 examples/**/results/
 .mypy_cache
 .coverage
-examples/data/Benninghoven_*.csv
